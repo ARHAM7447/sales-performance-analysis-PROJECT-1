@@ -1,0 +1,25 @@
+Category_of_Goods,Sub_Category,total_sales,total_profit,quantity
+"Dairy Products",Butter,104332714.30,15722503.45,23017
+"Dairy Products",Cheese,105335995.22,15770492.08,22705
+"Dairy Products",Milk,105820114.63,15782966.79,23081
+"Dairy Products",Yogurt,102522846.84,15316469.29,22223
+"Electric Appliances",Fans,103007283.36,15404534.61,22474
+"Electric Appliances",Microwaves,105807952.07,16083504.84,23337
+"Electric Appliances",Refrigerators,105112393.27,15650138.81,23147
+"Electric Appliances","Washing Machines",104901979.69,15564814.67,22944
+"Fast Food",Burgers,105356521.13,15829860.41,22851
+"Fast Food",Fries,104747652.40,15688696.65,23073
+"Fast Food",Pizzas,105703348.69,15817570.33,23394
+"Fast Food",Sandwiches,102043314.18,15451709.71,22519
+Furniture,Beds,104429410.77,15595446.82,22922
+Furniture,Chairs,99502274.72,14914877.04,22068
+Furniture,Sofas,105501807.03,15787824.47,22970
+Furniture,Tables,104583815.75,15510955.77,22692
+"Household Items",Buckets,103118220.71,15475820.78,22449
+"Household Items",Detergents,103262151.48,15429190.70,22655
+"Household Items",Mops,109568527.18,16395505.04,24191
+"Household Items",Utensils,103839996.08,15570777.35,22743
+"Sessional Fruits & Vegetables",Apples,104718861.68,15639827.33,23052
+"Sessional Fruits & Vegetables",Carrots,107517943.85,16136518.89,23231
+"Sessional Fruits & Vegetables",Mangoes,103837319.62,15513601.47,22637
+"Sessional Fruits & Vegetables",Tomatoes,103868569.53,15476904.13,23001
